@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Atribuição de Aulas 2026 - Painel</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body class="pagina-consulta">
+  <header>
+    <div class="header-left">
+      <img src="logo-etec.png" alt="Logo Etec" class="logo-img" />
+      <div class="logo">Atribuição de Aulas 2026</div>
+    </div>
+    <nav>
+      
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="card painel-atual">
+        <div class="painel-titulo">Professor em atribuição agora</div>
+        <div id="painel-nome" class="painel-nome">Nenhum professor em atendimento</div>
+        <div class="painel-status-label">Tempo em atendimento</div>
+        <div id="painel-tempo-decorrido" class="painel-tempo">--:--</div>
+        <div id="painel-status" class="painel-status">Aguardando início da atribuição...</div>
+
+        <div class="info-linha">
+          <strong>Próximo da fila:</strong>
+          <span id="painel-proximo-nome">---</span>
+          &nbsp;•&nbsp;
+          <span id="painel-proximo-horario">--:--</span>
+        </div>
+      </div>
+
+      <div class="card card-previsao">
+        <h2>Previsão de horários (início às 08h)</h2>
+        <p class="texto-previsao">
+          Atualizado automaticamente a cada movimentação na fila.
+        </p>
+        <table class="tabela-previsao">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Professor (nome + titulação)</th>
+              <th>Horário previsto de início</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-previsao-painel-corpo">
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Site desenvolvido pelo Prof. Eric Rodrigues.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

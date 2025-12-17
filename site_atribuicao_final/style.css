@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #0f172a;
+  color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 16px 24px;
+  background: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1f2937;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 52px;
+}
+
+header .logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+header nav a {
+  color: #9ca3af;
+  text-decoration: none;
+  margin-left: 16px;
+  font-size: 0.95rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+
+header nav a:hover {
+  border-color: #374151;
+  color: #e5e7eb;
+}
+
+header nav a.active {
+  background: #2563eb;
+  color: #f9fafb;
+  border-color: #2563eb;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+  background: #020617;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #1f2937;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Painel principal (consulta) */
+.painel-atual {
+  text-align: center;
+  padding: 24px;
+}
+
+.painel-titulo {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.painel-nome {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.painel-status-label {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 4px;
+}
+
+.painel-status {
+  font-size: 1rem;
+  margin-top: 8px;
+  color: #9ca3af;
+}
+
+.painel-tempo {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+/* Infos extras */
+.info-linha {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Página de controle */
+.grid-controle {
+  display: grid;
+  grid-template-columns: 1.1fr 1.1fr;
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .grid-controle {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  border-radius: 12px;
+  padding: 16px 18px;
+  background: #020617;
+  border: 1px solid #1f2937;
+  margin-top: 8px;
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+/* Dados do atendimento atual no controle */
+.dado-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.dado-valor {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+/* Formulário / Fila */
+label {
+  font-size: 0.85rem;
+  color: #e5e7eb;
+  display: block;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+textarea {
+  width: 100%;
+  background: #020617;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: #f9fafb;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+input {
+  width: 100%;
+  background: #020617;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: #f9fafb;
+  font-size: 0.95rem;
+}
+
+textarea::placeholder,
+input::placeholder {
+  color: #6b7280;
+}
+
+/* Botões */
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.1s, box-shadow 0.1s, background 0.2s;
+}
+
+button:active {
+  transform: scale(0.97);
+  box-shadow: none;
+}
+
+.btn-primario {
+  background: #2563eb;
+  color: #f9fafb;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+  margin-top: 8px;
+  margin-right: 8px;
+}
+
+.btn-primario:hover {
+  background: #1d4ed8;
+}
+
+.btn-perigo {
+  background: #b91c1c;
+  color: #fee2e2;
+  box-shadow: 0 8px 20px rgba(185, 28, 28, 0.4);
+  margin-top: 16px;
+}
+
+.btn-perigo:hover {
+  background: #991b1b;
+}
+
+/* Tabela de previsão */
+.card-previsao {
+  margin-top: 24px;
+}
+
+.texto-previsao {
+  margin-bottom: 8px;
+}
+
+.tabela-previsao {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+.tabela-previsao th,
+.tabela-previsao td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #1f2937;
+  text-align: left;
+}
+
+.tabela-previsao th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.tabela-previsao td {
+  color: #e5e7eb;
+}
+
+.tabela-previsao tr:last-child td {
+  border-bottom: none;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
